@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.img{
+    background-image: url('./photo/jumbotron-img\ 1.png');
+    width: 1440px;
+    height: 800px;
+    margin: 0 auto;
+}
+.body{
+    margin: 20px;
+}
+.name{
+    color: white
+    ;
+}
+button{
+    width: 100px;
+    height: 25px;
+    background-color: darkgreen;
+    color: white;
+    border-radius: 10px;
+}
+.b{
+    display: inline-block;
+    margin-right: 150px;
+    margin: 50px;
+    color: white;
+}
+.s{
+    display: inline-block;
+    margin-right: 20px;
+}
+.ypx {
+  display: flex;         
+  justify-content: center;          
+  padding: 10px;
+}
+
+.ppx{
+  width: 450    px;     
+  height: 300px;
+}
+.vcs{
+   background-color: rgb(0,0,0,0.5);
+   width: 400px;
+   height: 500px;   
+   color: white;
+   border-radius: 10px;
+   display: inline-block;
+   margin-right: 70px;
+
+
+}
